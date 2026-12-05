@@ -12,6 +12,9 @@ Langley, BC, Canada. I build and run a network of independent owner communities,
 
 ## A few of the communities
 
+See them all at **[Owner Boards](https://www.ownerboards.com)**, the hub for the whole network.
+
+
 - [Aventon Forum](https://www.aventonforum.com) (e-bikes)
 - [Jackery Forum](https://www.jackeryforum.com) (portable power)
 - [Anker SOLIX Forum](https://www.ankersolixforum.com) (portable power)
@@ -22,3 +25,19 @@ Langley, BC, Canada. I build and run a network of independent owner communities,
 ## Also
 
 - [Data-Safe](https://www.data-safe.ca), managed file backup for small businesses in Langley, running since 2005.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
